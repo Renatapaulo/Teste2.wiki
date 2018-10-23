@@ -1,0 +1,1 @@
+Aqui são informações sobre configuração do sistema
