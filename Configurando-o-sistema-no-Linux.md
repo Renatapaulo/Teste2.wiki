@@ -1,0 +1,1 @@
+Esta wiki é para configuração no sistema Linux
